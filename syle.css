@@ -1,0 +1,308 @@
+* {
+  margin: 0; padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #fdfdfd, #f8f9fa, #ececec);
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #0c1b2b, #1e2e45, #0c1b2b);
+  color: #fff;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+  transition: background 0.3s ease, backdrop-filter 0.3s ease;
+}
+
+header.scrolled {
+  background: rgba(12,27,43,0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Logo */
+.logo {
+  font-weight: 700;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #f0d879, #d4af37, #b8860b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+nav ul li a:hover {
+  background: linear-gradient(45deg, #d4af37, #f0d879);
+  color: #0c1b2b;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+  position: relative;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(12,27,43,0.8)),
+              url('toko-besi-terdekat-kps-steel-distributor-besi-jakarta-1024x536.jpg') center/cover no-repeat;
+}
+
+.hero-text {
+  position: relative;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+.hero-text::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  border-radius: 15px;
+}
+
+/* Sections */
+section {
+  padding: 80px 60px;
+  background: linear-gradient(to bottom, #ffffff, #f8f9fa);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #0c1b2b;
+}
+
+/* Grid Layout */
+.products, .superiority {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Cards */
+.card {
+  background: linear-gradient(180deg, #fff, #f6f6f6);
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 30px rgba(212,175,55,0.5);
+  background: linear-gradient(180deg, #fff, #fff8e1);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #0c1b2b, #1e2e45);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #0c1b2b, #1e2e45, #0c1b2b);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+/* Responsif */
+@media (max-width: 1024px) {
+  section {
+    padding: 60px 30px;
+  }
+  .hero-text h2 {
+    font-size: 2.5rem;
+  }
+  .hero-text p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 15px 30px;
+  }
+  nav ul {
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: rgba(12,27,43,0.95);
+    width: 180px;
+    display: none;
+    padding: 15px;
+    border-radius: 10px;
+  }
+  nav ul.show {
+    display: flex;
+  }
+  .hamburger {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h2 {
+    font-size: 2rem;
+  }
+  .hero-text p {
+    font-size: 1rem;
+  }
+}
+/* Hero Solusi Besi Terbaik */
+.hero-solusi {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+  position: relative;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(12,27,43,0.8)),
+              url('toko-besi-terdekat-kps-steel-distributor-besi-jakarta-1024x536.jpg') center/cover no-repeat;
+}
+
+.hero-solusi-text {
+  position: relative;
+  padding: 40px 60px;
+  max-width: 80%;
+  width: 750px;
+  background: rgba(0,0,0,0.5);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  text-align: center;
+}
+
+.hero-solusi-text::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  border-radius: 20px;
+  z-index: 0;
+}
+
+.hero-solusi-text h2 {
+  position: relative;
+  z-index: 1;
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #f0d879, #fff, #d4af37);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  word-wrap: break-word;
+}
+
+.hero-solusi-text p {
+  position: relative;
+  z-index: 1;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Responsif hero solusi */
+@media (max-width: 1024px) {
+  .hero-solusi-text {
+    padding: 30px 40px;
+    width: 90%;
+  }
+  .hero-solusi-text h2 {
+    font-size: 2.5rem;
+  }
+  .hero-solusi-text p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-solusi-text {
+    padding: 20px 25px;
+  }
+  .hero-solusi-text h2 {
+    font-size: 2rem;
+  }
+  .hero-solusi-text p {
+    font-size: 1rem;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}

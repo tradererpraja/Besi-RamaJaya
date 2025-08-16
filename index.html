@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Besi Modern</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="syle.css">
+</head>
+
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Toko Besi Ramajaya</div>
+    <nav class="nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#superiority">Superiority</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Hamburger -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-solusi">
+  <div class="hero-solusi-text">
+    <h2>Solusi Besi Terbaik Untuk Konstruksi Anda</h2>
+    <p>
+      Menyediakan Berbagai Jenis Besi Baja, Baja Ringan, dan Material Konstruksi Berkualitas Tinggi 
+      Untuk Membangun Masa Depan Yang Kokoh.
+    </p>
+  </div>
+</section>
+
+  <!-- Products -->
+  <section id="products">
+    <h2 class="section-title">Koleksi Premium Kami</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://www.mbtsteel.com/wp-content/uploads/2023/03/Besi-Hollow.webp" alt="Besi Hollow">
+        <div class="card-content">
+          <h3>Hollow Galvanis</h3>
+          <p>Kekuatan tinggi untuk konstruksi gedung dan infrastruktur.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://www.pusatbajabeton.com/wp-content/uploads/2023/09/atap-baja-ringan.jpg" alt="Baja Ringan">
+        <div class="card-content">
+          <h3>Baja Ringan</h3>
+          <p>Tahan lama, ringan, cocok untuk rangka atap & pagar.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://kpssteel.com/storage/2021/10/ukuran-besi-wf-jual-besi-jakarta-kps-steel.jpg" alt="Besi WF">
+        <div class="card-content">
+          <h3>Besi WF</h3>
+          <p>Material berkualitas untuk kebutuhan industri & otomotif.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Superiority -->
+  <section id="superiority">
+    <h2 class="section-title">Kenapa Memilih Kami?</h2>
+    <div class="superiority">
+      <div class="card">
+        <div class="card-content">
+          <h3>Kualitas Premium</h3>
+          <p>Besi dan material berkualitas tinggi dengan sertifikasi standar industri dan stok lengkap dari merk ternama.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-content">
+          <h3>Harga Transparan</h3>
+          <p>Kami menawarkan harga terbaik di pasaran dan diskon menarik untuk pembelian grosir atau loyal pelanggan.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-content">
+          <h3>Layanan Profesional</h3>
+          <p>Layanan pengantaran door-to-door dengan armada lengkap, mencakup wilayah Jakarta, serta free ongkir untuk wilayah Jakarta Barat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2 class="section-title">Tentang Kami</h2>
+    <p style="max-width:800px; margin:auto; text-align:center; line-height:1.8;">
+      Sebagai penyedia terkemuka besi dan baja, Rama Jaya mendukung berbagai proyek konstruksi, industri, dan properti di Jakarta. <br> 
+      Dengan pengalaman lebih dari 15 Tahun, kami menghadirkan solusi material terbaik didukung layanan profesional untuk kepuasan pelanggan. <br> 
+      Rama Jaya tidak hanya berfokus pada penyediaan material, tetapi juga membangun hubungan jangka panjang dengan pelanggan melalui keandalan produk dan layanan prima.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2 class="section-title">Hubungi Kami</h2>
+    <p style="text-align:center;">📍 Jl. Kembangan Raya No.33 RT.1/RW.3, Kembangan Utara, <br> 
+      Kec.Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610.</p>
+    <p style="text-align:center;">📞 0813-8956-4990 | ✉️ @tb.ramajaya</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Toko Besi Jaya. All rights reserved.</p>
+  </footer>
+
+  <!-- Script untuk efek blur navbar & hamburger -->
+  <script>
+    // Efek blur saat scroll
+    window.addEventListener("scroll", function() {
+      const header = document.querySelector("header");
+      if (window.scrollY > 50) {
+        header.classList.add("scrolled");
+      } else {
+        header.classList.remove("scrolled");
+      }
+    });
+
+    // Hamburger toggle
+    const hamburger = document.querySelector(".hamburger");
+    const nav = document.querySelector("nav ul");
+    hamburger.addEventListener("click", () => {
+      nav.classList.toggle("show");
+      hamburger.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>
